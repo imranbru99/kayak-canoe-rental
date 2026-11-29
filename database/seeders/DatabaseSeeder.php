@@ -240,5 +240,7 @@ Staff: riverside records and shuttle updates.'],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
